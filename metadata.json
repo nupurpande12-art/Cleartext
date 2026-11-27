@@ -1,0 +1,6 @@
+{
+  "name": "Cleartext",
+  "description": "Browser-based PII sanitizer for detecting, reviewing, masking, and pseudonymizing sensitive data in text and CSV files without sending user content over the network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
